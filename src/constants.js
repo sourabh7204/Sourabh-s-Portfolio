@@ -149,8 +149,8 @@ export const education = [
     img: hkbkLogo,
     school: "HKBK College of Engineering, Bengaluru",
     date: "Sep 2023 - Present",
-    grade: "7+ CGPA",
-    desc: "Currently in my third year of B.Tech in Information Science Engineering. I am learning programming, data structures, algorithms, web development, and full-stack development with the MERN stack. I am actively involved in projects and hands-on applications to strengthen my coding and software engineering skills.",
+    grade: "7.7+ CGPA",
+    desc: "Currently in my fourth year of B.Tech in Information Science Engineering. I am learning programming, data structures, algorithms, web development, and full-stack development with the MERN stack. I am actively involved in projects and hands-on applications to strengthen my coding and software engineering skills.",
     degree: "Bachelor of Technology - B.Tech (Information Science Engineering)",
   },
   {
