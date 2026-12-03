@@ -56,7 +56,7 @@ const About = () => {
 
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1bAvL_TCAf5fBvC9N4F1NN6aG8De0rce-/view?usp=drivesdk"
+            href="https://drive.google.com/file/d/1wh446fF9DEbzB7LzbA4pJiVFac7b6WFU/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 relative overflow-hidden"
